@@ -1,1 +1,1 @@
-* Pages API
+[Pages](https://github.com/Package7/wasp/wiki/Pages)
